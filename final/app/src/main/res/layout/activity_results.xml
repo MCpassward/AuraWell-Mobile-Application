@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <include layout="@layout/header_component"
+            android:id="@+id/headerResults"/>
+
+        <!-- Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Score Circle -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/white"
+                android:layout_marginBottom="24dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="32dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:text="Your PHQ-9 Score"
+                        android:textColor="@color/aurawell_text_secondary"
+                        android:textSize="16sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"/>
+
+                    <FrameLayout
+                        android:layout_width="160dp"
+                        android:layout_height="160dp"
+                        android:layout_marginBottom="16dp">
+
+                        <View
+                            android:id="@+id/scoreCircle"
+                            android:layout_width="160dp"
+                            android:layout_height="160dp"
+                            android:background="@drawable/circle_background"/>
+
+                        <TextView
+                            android:id="@+id/tvScore"
+                            android:text="15"
+                            android:textSize="56sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/white"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"/>
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvSeverity"
+                        android:text="Moderately Severe"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/aurawell_text_primary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        android:id="@+id/tvDescription"
+                        android:text="Professional help recommended"
+                        android:textSize="14sp"
+                        android:textColor="@color/aurawell_text_secondary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Risk Classification Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="@color/bg_white"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:text="Risk Level &amp; Action"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/aurawell_text_primary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"/>
+
+                    <TextView
+                        android:text="Action Required:"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/aurawell_text_secondary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/tvActionRequired"
+                        android:text="@string/app_name" 
+                        android:textAlignment="viewStart"
+                        android:textSize="16sp"
+                        android:textStyle="italic"
+                        android:textColor="@color/aurawell_primary"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"/>
+                         <!-- Note: tvDescription in Java maps to this concept, but I should bind it correctly.
+                              Existing layout used tvDescription inside the score card.
+                              I will keep tvDescription usage but moving/duplicating it might be confusing.
+                              Let's use tvDescription in Java to update THIS new text view, 
+                              and perhaps simplify the score card text. -->
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Recommendations Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="@color/white"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:text="📋 Recommendations"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/aurawell_text_primary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"/>
+
+                    <TextView
+                        android:id="@+id/tvRecommendations"
+                        android:text="• Consider professional counseling\n• Regular follow-up screenings\n• Engage in self-care activities\n• Connect with support networks"
+                        android:textSize="14sp"
+                        android:textColor="@color/aurawell_text_primary"
+                        android:lineSpacingExtra="4dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Action Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCreateReferral"
+                    android:text="Create Referral"
+                    android:textColor="@color/white"
+                    android:backgroundTint="@color/aurawell_primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginBottom="12dp"
+                    app:cornerRadius="8dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnDownloadCSV"
+                    android:text="📥 Download Results as CSV"
+                    android:textColor="@color/white"
+                    android:backgroundTint="@color/primary_blue"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginBottom="12dp"
+                    app:cornerRadius="8dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnViewResources"
+                    android:text="View Mental Health Resources"
+                    android:textColor="@color/aurawell_primary"
+                    android:backgroundTint="@color/white"
+                    app:strokeColor="@color/aurawell_primary"
+                    app:strokeWidth="2dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginBottom="12dp"
+                    app:cornerRadius="8dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnDone"
+                    android:text="Done"
+                    android:textColor="@color/aurawell_text_primary"
+                    android:backgroundTint="#E0E0E0"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    app:cornerRadius="8dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

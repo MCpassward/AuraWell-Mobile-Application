@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">AuraWell</string>
+
+    <!-- Common strings -->
+    <string name="add_patient">Add Patient</string>
+    <string name="save_patient">Save Patient</string>
+    <string name="cancel">Cancel</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="error_select_answer">Please select an answer</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+
+    <string name="patients">Patients</string>
+    <string name="create_referral">Create Referral</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="license_number">License Number / CHW ID</string>
+    <string name="username">Username</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register">Register</string>
+    <string name="already_have_account">Already have an account?</string>
+
+    <!-- 🆕 ADDED THIS LINE - This fixes the "Cannot resolve symbol 'login'" error -->
+    <string name="login">Login</string>
+
+    <!-- Missing strings from error report -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save">Save</string>
+    <string name="new_screening_title">New Screening</string>
+    <string name="select_patient">Select Patient</string>
+    <string name="self_screening">Self Screening</string>
+    <string name="create_account">Create Account</string>
+
+    <!-- PHQ-9 strings -->
+    <string name="not_at_all">Not at all</string>
+    <string name="several_days">Several days</string>
+    <string name="more_than_half">More than half the days</string>
+    <string name="nearly_everyday">Nearly every day</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="submit">Submit</string>
+    <string name="question_number">Question %1$d of %2$d</string>
+
+    <!-- Success messages -->
+    <string name="success_patient_created">Patient created successfully</string>
+    <string name="success_login">Login successful</string>
+    <string name="success_registration">Registration successful</string>
+    <string name="success_referral_created">Referral created successfully</string>
+
+    <!-- Error messages -->
+    <string name="error_empty_field">Please fill all fields</string>
+    <string name="error_database">Database error</string>
+    <string name="error_login_failed">Login failed</string>
+    <string name="error_password_too_short">Password too short</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors -->
+    <color name="primary_green">#00A651</color>
+    <color name="primary_blue">#1976D2</color>
+    
+    <!-- Background Colors -->
+    <color name="bg_light_green">#E6F7EF</color>
+    <color name="bg_light_blue">#E3F2FD</color>
+    <color name="bg_white">#FFFFFF</color>
+    
+    <!-- Status Colors -->
+    <color name="status_offline_red">#F87171</color>
+    
+    <!-- Semi-transparent whites for header cards -->
+    <color name="white_15">#26FFFFFF</color>
+    <color name="white_25">#40FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_95">#F2FFFFFF</color>
+
+    <!-- Legacy compatibility -->
+    <color name="green_primary">@color/primary_green</color>
+    <color name="blue_primary">@color/primary_blue</color>
+    <color name="white_primary">@color/bg_white</color>
+    <color name="light_green">@color/bg_light_green</color>
+    <color name="light_blue">@color/bg_light_blue</color>
+    <color name="aurawell_primary">@color/primary_green</color>
+    <color name="aurawell_primary_blue">@color/primary_blue</color>
+    <color name="aurawell_accent">@color/primary_blue</color>
+    <color name="aurawell_background">@color/bg_white</color>
+    <color name="aurawell_text_primary">#212121</color>
+    <color name="aurawell_text_secondary">#757575</color>
+    <color name="primary">@color/primary_green</color>
+    <color name="background">@color/bg_white</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#D32F2F</color>
+    <color name="success">#00A651</color>
+    <color name="risk_moderate">#FFA726</color>
+    <color name="risk_minimal">#00A651</color>
+    <color name="risk_severe">#D32F2F</color>
+    <color name="status_pending">#FFC107</color>
+    <color name="status_approved">#00A651</color>
+    <color name="status_rejected">#D32F2F</color>
+    <color name="risk_low">#00A651</color>
+    <color name="risk_mild">#FFC107</color>
+    <color name="divider">#E0E0E0</color>
+</resources>

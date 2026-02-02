@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@color/white_95"
+    android:elevation="8dp"
+    android:paddingVertical="8dp"
+    android:minHeight="56dp">
+
+    <!-- Home Button -->
+    <LinearLayout
+        android:id="@+id/btnNavHome"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+
+        <ImageView
+            android:id="@+id/ivNavHome"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_home"
+            android:tint="@color/primary_green"/>
+
+        <TextView
+            android:id="@+id/tvNavHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Home"
+            android:textSize="10sp"
+            android:textColor="@color/primary_green"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <!-- Patients Button -->
+    <LinearLayout
+        android:id="@+id/btnNavPatients"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+
+        <ImageView
+            android:id="@+id/ivNavPatients"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_users"
+            android:tint="@color/primary_blue"/>
+
+        <TextView
+            android:id="@+id/tvNavPatients"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Patients"
+            android:textSize="10sp"
+            android:textColor="@color/primary_blue"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <!-- Learn Button -->
+    <LinearLayout
+        android:id="@+id/btnNavLearn"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+
+        <ImageView
+            android:id="@+id/ivNavLearn"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_book"
+            android:tint="@color/primary_blue"/>
+
+        <TextView
+            android:id="@+id/tvNavLearn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Learn"
+            android:textSize="10sp"
+            android:textColor="@color/primary_blue"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <!-- Profile Button -->
+    <LinearLayout
+        android:id="@+id/btnNavProfile"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+
+        <FrameLayout
+            android:layout_width="20dp"
+            android:layout_height="20dp">
+            
+            <ImageView
+                android:id="@+id/ivNavProfile"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:scaleType="centerCrop"
+                android:background="@drawable/bg_profile_icon"
+                android:src="@drawable/ic_user"
+                android:tint="@color/primary_blue"/>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvNavProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Profile"
+            android:textSize="10sp"
+            android:textColor="@color/primary_blue"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+</LinearLayout>

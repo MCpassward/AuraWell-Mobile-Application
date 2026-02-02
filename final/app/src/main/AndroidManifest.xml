@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions for camera and storage -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="28" />
+
+    <application
+        android:name=".AuraWellApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_aurawel_logo"
+        android:label="AuraWell"
+        android:roundIcon="@drawable/ic_aurawel_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Aurawell">
+        
+        <!-- Landing Activity - Main Entry Point -->
+        <activity
+            android:name=".activities.LandingActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Authentication Activities -->
+        <activity android:name=".activities.LoginActivity" android:exported="false" />
+        <activity android:name=".activities.RegisterActivity" android:exported="false" />
+        
+        <!-- Main Dashboard -->
+        <activity android:name=".activities.DashboardActivity" android:exported="false" />
+        
+        <!-- Screening Activities -->
+        <activity android:name=".activities.ScreeningQuestionnaireActivity" android:exported="false" />
+        <activity android:name=".activities.ResultsActivity" android:exported="false" />
+        <activity android:name=".activities.ScreeningHistoryActivity" android:exported="false" />
+        
+        <!-- Patient Management Activities -->
+        <activity android:name=".activities.PatientListActivity" android:exported="false" />
+        <activity android:name=".activities.PatientDetailActivity" android:exported="false" />
+        <activity android:name=".activities.AddPatientActivity" android:exported="false" />
+        
+        <!-- Referral Activities -->
+        <activity android:name=".activities.ReferralActivity" android:exported="false" />
+        <activity android:name=".activities.ReferralListActivity" android:exported="false" />
+        
+        <!-- Wellness & Analytics Activities -->
+        <activity android:name=".activities.WellnessTimerActivity" android:exported="false" />
+        <activity android:name=".activities.AnalyticsActivity" android:exported="false" />
+        <activity android:name=".activities.ResourcesActivity" android:exported="false" />
+        <activity android:name=".activities.ProfileActivity" android:exported="false" />
+        <activity android:name=".activities.EditProfileActivity" android:exported="false" />
+        
+        <!-- Old MainActivity (can be removed later) -->
+        <activity android:name=".activities.MainActivity" android:exported="false" />
+        
+        <!-- FileProvider for sharing files (camera images) -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        
+    </application>
+
+</manifest>

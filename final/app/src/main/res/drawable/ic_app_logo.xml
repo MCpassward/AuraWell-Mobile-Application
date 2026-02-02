@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Circular teal background -->
+    <path
+        android:fillColor="#00B894"
+        android:pathData="M50,10 C70,10 85,25 85,45 C85,65 70,80 50,80 C30,80 15,65 15,45 C15,25 30,10 50,10 Z" />
+
+    <!-- Heart icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,72 C50,72 18,53 18,33 C18,23 25,16 34,16 C40,16 45,19 50,24 C55,19 60,16 66,16 C75,16 82,23 82,33 C82,53 50,72 50,72 Z" />
+</vector>
